@@ -2,7 +2,7 @@
 
 > A modular desktop companion robot for Raspberry Pi - animated face, body language, perception, speech, LLM
 > conversation, on-device learning, and a web API.
-
+![Alt](https://repobeats.axiom.co/api/embed/4f8bce7da05f5233f258c38e975ffd64fe556024.svg "Repobeats analytics image")
 [![Python](https://img.shields.io/badge/Python-3.12%2B-blue.svg)](https://www.python.org/)
 [![Ruff](https://img.shields.io/badge/lint-Ruff-orange.svg)](https://docs.astral.sh/ruff/)
 [![MyPy](https://img.shields.io/badge/types-MyPy%20strict-blue.svg)](https://mypy.readthedocs.io/)
